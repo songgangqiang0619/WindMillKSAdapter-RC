@@ -1,0 +1,20 @@
+{
+  "package": {
+    "arm64_simulator": true,
+    "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/d63ae1b17d916c413c99b6c150f213f33eec6ad1307533c678194624df321ede/WindMillKSAdapter.xcframework.zip",
+    "filename": "WindMillKSAdapter.xcframework.zip",
+    "files": {
+      "Package.swift": "71eef32afbfbb5a10659dbdd88bcd42dedba24686645549bff378755780ef500",
+      "Sources/KSAdapterSupport/Support.swift": "070b898401e56fd99a7d5e282c617b2365deb708fd45082dbe28fcc6b1ca7026"
+    },
+    "product": "KSAdapter",
+    "repo": "WindMillKSAdapter-RC",
+    "sha256": "d63ae1b17d916c413c99b6c150f213f33eec6ad1307533c678194624df321ede",
+    "tag": "5.12.4",
+    "url": "https://github.com/songgangqiang0619/WindMillKSAdapter-RC.git"
+  },
+  "plan_sha256": "85f5fa325bb011bb304cc11df35a8e2c17b67c583874c8e98a0daeb0af601ab1",
+  "sdk_version": "5.12.1",
+  "source_commit": "03c1d2b9d6b4869e7c22c639b49d0db62e72f54f",
+  "status": "rc"
+}
